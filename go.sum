@@ -56,8 +56,8 @@ github.com/nmiyake/pkg/gofiles v1.2.0/go.mod h1:aPXiVvXPwxNanRNuFIRVPYn6eTC4qxjD
 github.com/nwaples/rardecode v1.1.0/go.mod h1:5DzqNKiOdpKKBH87u8VlvAnPZMXcGRhxWkRpHbbfGS0=
 github.com/nwaples/rardecode v1.1.3 h1:cWCaZwfM5H7nAD6PyEdcVnczzV8i/JtotnyW/dD9lEc=
 github.com/nwaples/rardecode v1.1.3/go.mod h1:5DzqNKiOdpKKBH87u8VlvAnPZMXcGRhxWkRpHbbfGS0=
-github.com/palantir/amalgomate v1.63.0 h1:XHnK7ojRXuVj5or4gSYQTekXQrdqNzGJyLQ1Gp9R11c=
-github.com/palantir/amalgomate v1.63.0/go.mod h1:DnoNqQu3lx5hUMXrH4wB4SYwiAVTXXDzMvEXUtRk9oU=
+github.com/palantir/amalgomate v1.64.0 h1:2zxiRb5tKEJhaJlHhGSL+PXNJAXztt+sbajrcz/6uG0=
+github.com/palantir/amalgomate v1.64.0/go.mod h1:W4f+njzKUHgz0LuyBogrqyImo7Aze07fbnYpvpxqGF4=
 github.com/palantir/godel/v2 v2.209.0 h1:SXxdnjYYoyjqUokRw/QOVT1OvM5FWkz7qEQZkGL2J1U=
 github.com/palantir/godel/v2 v2.209.0/go.mod h1:2NPzUyIbKNttieTivMQsFt6Yw2IVb6amk1dGhsw15VY=
 github.com/palantir/okgo v1.77.0 h1:qWY09rvofvihP5pkBCfUGkMmMFoI/ubSgDPsqCEBCYM=
