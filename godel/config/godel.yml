@@ -3,19 +3,19 @@ plugins:
     - https://github.com/{{index GroupParts 1}}/{{index GroupParts 2}}/releases/download/v{{Version}}/{{Product}}-{{Version}}-{{OS}}-{{Arch}}.tgz
   plugins:
     - locator:
-        id: com.palantir.godel-amalgomate-plugin:amalgomate-plugin:1.67.0
+        id: com.palantir.godel-amalgomate-plugin:amalgomate-plugin:1.68.0
         checksums:
-          darwin-amd64: 22fee3c65a971aef33cf0c8893af8c97b8b027aa0d097d5fe937ab2539c15459
-          darwin-arm64: 8d4117457735a1305ff636e04a8464550ff1339ba8675dea26b8a172b0469422
-          linux-amd64: cb4151037c3c2d8c437654fa70ce0caa699a498e28e70b31471d396cfd6f93f5
-          linux-arm64: e2faa2cadfd83d527faa95a44d35f4d109476b6604c6170c5fa6196fac311913
+          darwin-amd64: b097cb727ee5fcbc0512e7ee15844691e0e1dc508e4ad4aee6c7293f06950244
+          darwin-arm64: 4460b5c6229a51bcf8847a1c85574a878db2462cdb1edb56d6b325c31b1a39ee
+          linux-amd64: f370949d29297e7749c6d8887cd0d04c09c6b2288eb8089940e2a5acbc958778
+          linux-arm64: cd18927b91ac36e5b29278534764303ddc926155a28e8e718be1752119468098
     - locator:
-        id: com.palantir.godel-mod-plugin:mod-plugin:1.65.0
+        id: com.palantir.godel-mod-plugin:mod-plugin:1.66.0
         checksums:
-          darwin-amd64: ac306550c80ae85557dba51442a39c7af61383785f58f8a24aaa2ec305274712
-          darwin-arm64: aa3563a262dc6bce289e5fe7b4139df3f92cff673a07a67fe36c6275b72a7fbf
-          linux-amd64: 85310d211554818bafac2a2be7482e630744039373767444340f615161b428ee
-          linux-arm64: 155e5bf7762219f96858c8ab7d35471313a4f084a0df219479b88a5f069f0400
+          darwin-amd64: 7d5f0c97bd2caa0b1393f0a05978d0167e9f3b6dd3960d12b8ee5267733dae8b
+          darwin-arm64: fc1e8dfc6028b89852910baa3d9b3c1223946adad55959b0693740ff8b160c0f
+          linux-amd64: b60034b18bc42bd7c0be84043b6311d35c69f86ebdd9327f4cb2d94f0a3cf99e
+          linux-arm64: 72b2945437e80287e589253d186da0b4e83098e5f114b18a5ac8909a459dbcac
 environment:
   GO111MODULE: "on"
   GOFLAGS: "-mod=vendor"
