@@ -62,8 +62,8 @@ github.com/palantir/godel/v2 v2.209.0 h1:SXxdnjYYoyjqUokRw/QOVT1OvM5FWkz7qEQZkGL
 github.com/palantir/godel/v2 v2.209.0/go.mod h1:2NPzUyIbKNttieTivMQsFt6Yw2IVb6amk1dGhsw15VY=
 github.com/palantir/okgo v1.78.0 h1:CLwQRwt6SnpAMr+ttP+WDFDAQONAIEhXV3K2qHU6ylc=
 github.com/palantir/okgo v1.78.0/go.mod h1:34w9G1ZJ8Dobb7//rpoUfCfJMxDfoBS9JorBylPGXs0=
-github.com/palantir/pkg v1.3.0 h1:v3n/nDkdNQjwASw9CoC5ur1ghpHT44mOmQ+bavVR3pk=
-github.com/palantir/pkg v1.3.0/go.mod h1:qB+RCNzPSp4oF6fjtZNdN6ygAjwKCCblfWgg8N/9abA=
+github.com/palantir/pkg v1.5.0 h1:kYtiDyUTo+ASbaKJdQuWN5jwBa9Ugqy+zKLpFzLnIn8=
+github.com/palantir/pkg v1.5.0/go.mod h1:Uh49K41jSCVXcWhC/5ccr5PpWgcZXqF9L/aEvGZEKUE=
 github.com/palantir/pkg/cobracli v1.4.0 h1:pMSAaz3rzfkVuaGgOmrgqMkDefizoHdcXtzUroFf5u8=
 github.com/palantir/pkg/cobracli v1.4.0/go.mod h1:F3PqaAXFuDoH16b6aorTDb1pcQPTw9aZOJ8cWnBmALs=
 github.com/palantir/pkg/gittest v1.3.0 h1:JkoXNT3MWhlmmDyNhpkYJlQG4Boe99d9M15QJcIFlns=
